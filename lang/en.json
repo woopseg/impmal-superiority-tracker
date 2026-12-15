@@ -1,0 +1,88 @@
+{
+  "IMSUP": {
+    "Title": "Superiority",
+    "HudHint": "Drag to move. Double-click the title to reset the position.",
+    "Plus": "Increase Superiority",
+    "Minus": "Decrease Superiority",
+    "Settings": {
+      "Auto": {
+        "Name": "Change Superiority automatically",
+        "Hint": "Active GM only. Applies the rules below during combat."
+      },
+      "TroopMode": {
+        "Name": "Troop gain threshold",
+        "Hint": "How many Troops must be defeated in one round to gain Superiority."
+      },
+      "TroopModeHighest": "Highest Resolve among Troops and Leaders",
+      "TroopModeFixed": "Fixed number",
+      "TroopFixed": {
+        "Name": "Fixed Troop threshold",
+        "Hint": "Used only when the threshold is a fixed number."
+      },
+      "TroopGain": {
+        "Name": "Gain when the Troop threshold is reached",
+        "Hint": "Applied once per round."
+      },
+      "EliteGain": {
+        "Name": "Gain per defeated Elite",
+        "Hint": "0 disables."
+      },
+      "LeaderGain": {
+        "Name": "Gain per defeated Leader",
+        "Hint": "0 disables."
+      },
+      "CritLoss": {
+        "Name": "Loss for a party member's first Critical Wound",
+        "Hint": "Once per party member per combat. 0 disables."
+      },
+      "DefeatLoss": {
+        "Name": "Loss for a defeated party member",
+        "Hint": "Once per party member per combat. 0 disables."
+      },
+      "Min": {
+        "Name": "Minimum Superiority",
+        "Hint": "Automatic and manual decreases never go below this value."
+      },
+      "Announce": {
+        "Name": "Announce changes in chat"
+      },
+      "AnnounceGM": "Whisper to GM",
+      "AnnouncePublic": "Public message",
+      "AnnounceNone": "Do not announce",
+      "HudShow": {
+        "Name": "Show the Superiority window",
+        "Hint": "World setting that applies to all players."
+      },
+      "HudShowAlways": "Always",
+      "HudShowCombat": "Only during combat",
+      "HudShowNever": "Never",
+      "HudEnabled": {
+        "Name": "Show the window on this client",
+        "Hint": "Personal switch. The window is also hidden when the world setting says so."
+      },
+      "HudScale": {
+        "Name": "Window scale",
+        "Hint": "Personal setting, 50% to 250%."
+      },
+      "ShowEnemies": {
+        "Name": "Show enemies' Momentum to players",
+        "Hint": "WFRP 5e only. Hidden tokens are never shown to players."
+      }
+    },
+    "Chat": {
+      "Header": "Superiority",
+      "Changed": "{from} → {to}",
+      "Troop": "{count} Troops defeated (needed {threshold})",
+      "Elite": "{count} Elite(s) defeated",
+      "Leader": "{count} Leader(s) defeated",
+      "Crit": "{names}: first Critical Wound",
+      "Defeat": "{names}: defeated",
+      "Manual": "Changed manually"
+    },
+    "Momentum": {
+      "Title": "Momentum",
+      "Empty": "No Momentum",
+      "Remove": "Remove Momentum"
+    }
+  }
+}
