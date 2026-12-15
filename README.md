@@ -20,3 +20,9 @@ Momentum in 5e is a yes/no status per character, and the system already gains an
 * Started only when the world uses a 5e rule switch (Edition Configuration: Tests, Career Advancement, Advancement Costs, Armour Criticals or Ambitions set to 5e). The Dark Deals and Resilience/Resolve options are ignored on purpose, they are on by default even in a 4e world. In a pure 4e world the module does nothing at all.
 * Same window behaviour as for Imperium Maledictum: drag anywhere, double-click the title to reset, personal scale and on/off switch. The world setting defaults to "Only during combat".
 * Players never see hidden tokens. Enemies' Momentum is shown to players unless you turn off "Show enemies' Momentum to players". The GM gets an x button to remove Momentum from a row.
+
+## Foundry installation
+
+Install through Foundry using this Manifest URL:
+
+https://github.com/woopseg/impmal-superiority-tracker/releases/download/v0.2.0/module.json
