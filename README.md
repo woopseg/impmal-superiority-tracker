@@ -25,4 +25,4 @@ Momentum in 5e is a yes/no status per character, and the system already gains an
 
 Install through Foundry using this Manifest URL:
 
-https://github.com/woopseg/impmal-superiority-tracker/releases/download/v0.2.0/module.json
+https://github.com/woopseg/impmal-superiority-tracker/releases/download/v0.2.1/module.json

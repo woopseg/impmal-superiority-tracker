@@ -33,8 +33,15 @@ export class FloatingHud {
     const title = document.createElement("div");
     title.className = "ims-title";
     title.textContent = game.i18n.localize(this.titleKey);
-    title.addEventListener("dblclick", () => this.resetPosition());
     el.appendChild(title);
+    // enableDrag() captures the pointer on `el`, which retargets click/dblclick to `el` itself,
+    // so a listener on the title never fires. Listen on the whole HUD and test the original hit point.
+    el.addEventListener("dblclick", (ev) => {
+      if (ev.target.closest("button")) return;
+      const r = title.getBoundingClientRect();
+      const inTitle = ev.clientX >= r.left && ev.clientX <= r.right && ev.clientY >= r.top && ev.clientY <= r.bottom;
+      if (inTitle) this.resetPosition();
+    });
 
     this.body = document.createElement("div");
     this.body.className = "ims-body";
@@ -107,6 +114,7 @@ export class FloatingHud {
   }
 
   resetPosition() {
+    this.place(this.el, DEFAULT_POS.fx * window.innerWidth, DEFAULT_POS.fy * window.innerHeight);
     game.settings.set(MODULE_ID, "hudPos", { ...DEFAULT_POS }).then(() => this.applyPosition());
   }
 
